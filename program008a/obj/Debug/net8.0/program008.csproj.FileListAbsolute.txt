@@ -1,0 +1,15 @@
+C:\is-project\program008a\bin\Debug\net8.0\program008.exe
+C:\is-project\program008a\bin\Debug\net8.0\program008.deps.json
+C:\is-project\program008a\bin\Debug\net8.0\program008.runtimeconfig.json
+C:\is-project\program008a\bin\Debug\net8.0\program008.dll
+C:\is-project\program008a\bin\Debug\net8.0\program008.pdb
+C:\is-project\program008a\obj\Debug\net8.0\program008.GeneratedMSBuildEditorConfig.editorconfig
+C:\is-project\program008a\obj\Debug\net8.0\program008.AssemblyInfoInputs.cache
+C:\is-project\program008a\obj\Debug\net8.0\program008.AssemblyInfo.cs
+C:\is-project\program008a\obj\Debug\net8.0\program008.csproj.CoreCompileInputs.cache
+C:\is-project\program008a\obj\Debug\net8.0\program008.sourcelink.json
+C:\is-project\program008a\obj\Debug\net8.0\program008.dll
+C:\is-project\program008a\obj\Debug\net8.0\refint\program008.dll
+C:\is-project\program008a\obj\Debug\net8.0\program008.pdb
+C:\is-project\program008a\obj\Debug\net8.0\program008.genruntimeconfig.cache
+C:\is-project\program008a\obj\Debug\net8.0\ref\program008.dll
