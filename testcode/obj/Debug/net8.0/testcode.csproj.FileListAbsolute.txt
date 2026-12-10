@@ -1,0 +1,15 @@
+C:\is-project\testcode\obj\Debug\net8.0\testcode.GeneratedMSBuildEditorConfig.editorconfig
+C:\is-project\testcode\obj\Debug\net8.0\testcode.AssemblyInfoInputs.cache
+C:\is-project\testcode\obj\Debug\net8.0\testcode.AssemblyInfo.cs
+C:\is-project\testcode\obj\Debug\net8.0\testcode.csproj.CoreCompileInputs.cache
+C:\is-project\testcode\obj\Debug\net8.0\testcode.sourcelink.json
+C:\is-project\testcode\bin\Debug\net8.0\testcode.exe
+C:\is-project\testcode\bin\Debug\net8.0\testcode.deps.json
+C:\is-project\testcode\bin\Debug\net8.0\testcode.runtimeconfig.json
+C:\is-project\testcode\bin\Debug\net8.0\testcode.dll
+C:\is-project\testcode\bin\Debug\net8.0\testcode.pdb
+C:\is-project\testcode\obj\Debug\net8.0\testcode.dll
+C:\is-project\testcode\obj\Debug\net8.0\refint\testcode.dll
+C:\is-project\testcode\obj\Debug\net8.0\testcode.pdb
+C:\is-project\testcode\obj\Debug\net8.0\testcode.genruntimeconfig.cache
+C:\is-project\testcode\obj\Debug\net8.0\ref\testcode.dll
